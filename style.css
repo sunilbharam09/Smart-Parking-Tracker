@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #17758d;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.vehicle-form, .receipt {
+    width: 300px;
+    background: white;
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+.vehicle-form input {
+    width: 94%;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.vehicle-form button {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.controls {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.controls input, .controls select {
+    padding: 10px;
+    margin: 5px;
+    width: 150px;
+}
+
+.stats {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding: 20px;
+}
+
+.spot {
+    padding: 15px;
+    background: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.spot.free {
+    border: 2px solid green;
+}
+
+.spot.taken {
+    border: 2px solid red;
+}
+
+.spot button {
+    margin-top: 8px;
+    padding: 5px 12px;
+    cursor: pointer;
+}
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.form-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.form-image img {
+    width: 250px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}

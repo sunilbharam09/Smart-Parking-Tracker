@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Parking Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Smart Parking Tracker</h1>
+</header>
+
+<div class="vehicle-form">
+    <h2>Vehicle Entry</h2>
+    <input type="text" id="ownerName" placeholder="Owner Name">
+    <input type="text" id="vehicleNumber" placeholder="Vehicle Number">
+    <button id="submitVehicle">Submit</button>
+</div>
+
+<div class="receipt" id="receipt" style="display:none;">
+    <h3>Parking Receipt</h3>
+    <p id="receiptOwner"></p>
+    <p id="receiptVehicle"></p>
+    <p id="receiptSpot"></p>
+</div>
+
+<div class="controls">
+    <input id="searchInput" placeholder="Search spot (A1, B3...)">
+    <select id="filterSelect">
+        <option value="all">All</option>
+        <option value="free">Free</option>
+        <option value="taken">Taken</option>
+    </select>
+</div>
+
+<div class="stats">
+    <p>Total Spots: <span id="totalSpots"></span></p>
+    <p>Free Spots: <span id="freeSpots"></span></p>
+    <p>Taken Spots: <span id="takenSpots"></span></p>
+</div>
+
+<div id="grid"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
